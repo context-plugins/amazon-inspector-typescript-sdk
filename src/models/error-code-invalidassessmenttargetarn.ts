@@ -1,0 +1,66 @@
+import * as s from "../core/validation/index.js";
+import type { EnumSchema } from "../core/validation/schema.js";
+
+/** Code that indicates the type of error that is generated. */
+export const ErrorCodeInvalidassessmenttargetarn = {
+  InvalidAssessmentTargetArn: "INVALID_ASSESSMENT_TARGET_ARN",
+  InvalidAssessmentTemplateArn: "INVALID_ASSESSMENT_TEMPLATE_ARN",
+  InvalidAssessmentRunArn: "INVALID_ASSESSMENT_RUN_ARN",
+  InvalidFindingArn: "INVALID_FINDING_ARN",
+  InvalidResourceGroupArn: "INVALID_RESOURCE_GROUP_ARN",
+  InvalidRulesPackageArn: "INVALID_RULES_PACKAGE_ARN",
+  InvalidResourceArn: "INVALID_RESOURCE_ARN",
+  InvalidSnsTopicArn: "INVALID_SNS_TOPIC_ARN",
+  InvalidIamRoleArn: "INVALID_IAM_ROLE_ARN",
+  InvalidAssessmentTargetName: "INVALID_ASSESSMENT_TARGET_NAME",
+  InvalidAssessmentTargetNamePattern: "INVALID_ASSESSMENT_TARGET_NAME_PATTERN",
+  InvalidAssessmentTemplateName: "INVALID_ASSESSMENT_TEMPLATE_NAME",
+  InvalidAssessmentTemplateNamePattern: "INVALID_ASSESSMENT_TEMPLATE_NAME_PATTERN",
+  InvalidAssessmentTemplateDuration: "INVALID_ASSESSMENT_TEMPLATE_DURATION",
+  InvalidAssessmentTemplateDurationRange: "INVALID_ASSESSMENT_TEMPLATE_DURATION_RANGE",
+  InvalidAssessmentRunDurationRange: "INVALID_ASSESSMENT_RUN_DURATION_RANGE",
+  InvalidAssessmentRunStartTimeRange: "INVALID_ASSESSMENT_RUN_START_TIME_RANGE",
+  InvalidAssessmentRunCompletionTimeRange: "INVALID_ASSESSMENT_RUN_COMPLETION_TIME_RANGE",
+  InvalidAssessmentRunStateChangeTimeRange: "INVALID_ASSESSMENT_RUN_STATE_CHANGE_TIME_RANGE",
+  InvalidAssessmentRunState: "INVALID_ASSESSMENT_RUN_STATE",
+  InvalidTag: "INVALID_TAG",
+  InvalidTagKey: "INVALID_TAG_KEY",
+  InvalidTagValue: "INVALID_TAG_VALUE",
+  InvalidResourceGroupTagKey: "INVALID_RESOURCE_GROUP_TAG_KEY",
+  InvalidResourceGroupTagValue: "INVALID_RESOURCE_GROUP_TAG_VALUE",
+  InvalidAttribute: "INVALID_ATTRIBUTE",
+  InvalidUserAttribute: "INVALID_USER_ATTRIBUTE",
+  InvalidUserAttributeKey: "INVALID_USER_ATTRIBUTE_KEY",
+  InvalidUserAttributeValue: "INVALID_USER_ATTRIBUTE_VALUE",
+  InvalidPaginationToken: "INVALID_PAGINATION_TOKEN",
+  InvalidMaxResults: "INVALID_MAX_RESULTS",
+  InvalidAgentId: "INVALID_AGENT_ID",
+  InvalidAutoScalingGroup: "INVALID_AUTO_SCALING_GROUP",
+  InvalidRuleName: "INVALID_RULE_NAME",
+  InvalidSeverity: "INVALID_SEVERITY",
+  InvalidLocale: "INVALID_LOCALE",
+  InvalidEvent: "INVALID_EVENT",
+  AssessmentTargetNameAlreadyTaken: "ASSESSMENT_TARGET_NAME_ALREADY_TAKEN",
+  AssessmentTemplateNameAlreadyTaken: "ASSESSMENT_TEMPLATE_NAME_ALREADY_TAKEN",
+  InvalidNumberOfAssessmentTargetArns: "INVALID_NUMBER_OF_ASSESSMENT_TARGET_ARNS",
+  InvalidNumberOfAssessmentTemplateArns: "INVALID_NUMBER_OF_ASSESSMENT_TEMPLATE_ARNS",
+  InvalidNumberOfAssessmentRunArns: "INVALID_NUMBER_OF_ASSESSMENT_RUN_ARNS",
+  InvalidNumberOfFindingArns: "INVALID_NUMBER_OF_FINDING_ARNS",
+  InvalidNumberOfResourceGroupArns: "INVALID_NUMBER_OF_RESOURCE_GROUP_ARNS",
+  InvalidNumberOfRulesPackageArns: "INVALID_NUMBER_OF_RULES_PACKAGE_ARNS",
+  InvalidNumberOfAssessmentRunStates: "INVALID_NUMBER_OF_ASSESSMENT_RUN_STATES",
+  InvalidNumberOfTags: "INVALID_NUMBER_OF_TAGS",
+  InvalidNumberOfResourceGroupTags: "INVALID_NUMBER_OF_RESOURCE_GROUP_TAGS",
+  InvalidNumberOfAttributes: "INVALID_NUMBER_OF_ATTRIBUTES",
+  InvalidNumberOfUserAttributes: "INVALID_NUMBER_OF_USER_ATTRIBUTES",
+  InvalidNumberOfAgentIds: "INVALID_NUMBER_OF_AGENT_IDS",
+  InvalidNumberOfAutoScalingGroups: "INVALID_NUMBER_OF_AUTO_SCALING_GROUPS",
+  InvalidNumberOfRuleNames: "INVALID_NUMBER_OF_RULE_NAMES",
+  InvalidNumberOfSeverities: "INVALID_NUMBER_OF_SEVERITIES",
+} as const;
+export type ErrorCodeInvalidassessmenttargetarn =
+  | (typeof ErrorCodeInvalidassessmenttargetarn)[keyof typeof ErrorCodeInvalidassessmenttargetarn]
+  | (string & {});
+
+export const errorCodeInvalidassessmenttargetarnSchema: EnumSchema<ErrorCodeInvalidassessmenttargetarn> =
+  s.enumOf<ErrorCodeInvalidassessmenttargetarn>(ErrorCodeInvalidassessmenttargetarn);
